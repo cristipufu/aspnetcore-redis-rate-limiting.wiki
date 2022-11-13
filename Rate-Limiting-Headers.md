@@ -2,12 +2,16 @@
 
 This sample shows how to set the default rate limiting headers:
 
+<br>
+
 
 | HTTP Header            | Description                                                  |
 | -------------------    | -------------------------------------------------------------|
 | x-ratelimit-limit      | Request limit per timespan: 100/30m                          |
 | x-ratelimit-remaining  | The number of requests left for the time window              |
 | x-ratelimit-reset      | The remaining window before the rate limit resets in seconds |
+
+<br>
 
 ```C#
 public static Func<HttpContext, RateLimitLease, CancellationToken, ValueTask> OnRejected { get; } = (httpContext, lease, token) =>
@@ -37,3 +41,5 @@ public static Func<HttpContext, RateLimitLease, CancellationToken, ValueTask> On
     return ValueTask.CompletedTask;
 };
 ```
+
+You can find the sample here [RateLimitMetadata.cs](https://github.com/cristipufu/aspnetcore-redis-rate-limiting/blob/master/src/RedisRateLimiting.AspNetCore/RateLimitMetadata.cs)
