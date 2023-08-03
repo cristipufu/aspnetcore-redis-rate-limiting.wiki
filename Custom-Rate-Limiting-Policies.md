@@ -1,5 +1,7 @@
 ### Custom Rate Limiting Policies
 
+Check this out as well: https://github.com/dotnet/aspnetcore/issues/45603
+
 Apply different rate limits based on http headers or user identity. Multi-tenant applications, user licensing, etc.
 
 You can find the whole sample here: [ClientIdRateLimiterPolicy.cs](https://github.com/cristipufu/aspnetcore-redis-rate-limiting/blob/master/test/RedisRateLimiting.Sample.AspNetCore/Samples/ClientIdRateLimiterPolicy.cs)
